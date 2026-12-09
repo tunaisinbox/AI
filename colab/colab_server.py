@@ -18,8 +18,8 @@ from pyngrok import ngrok
 # 設定項目（必要に応じて書き換えてください）
 # ==========================================
 MODEL_ID = "Qwen/Qwen2.5-7B-Instruct"  # 軽量化したい場合は "Qwen/Qwen2.5-3B-Instruct" に変更可
-NGROK_AUTH_TOKEN = ""  # ngrokのトークンを使う場合はここに貼り付け
-EXPECTED_API_KEY = ""  # 合言葉を設定する場合はここに文字列を入れる（例: "my-secret-123"）
+NGROK_AUTH_TOKEN = "3C4KCwUdOKeUeLbkwZigiPnUApH_7Yf21b3E7eukJvtpdiV3F"  # ngrokのトークンを使う場合はここに貼り付け
+EXPECTED_API_KEY = "aN27rceCEDMYVH8ZexCU4skxFTfmAHztHAKInil6"  # 合言葉を設定する場合はここに文字列を入れる（例: "my-secret-123"）
 
 # ==========================================
 # 1. モデル読み込み（4bit量子化）
