@@ -1,0 +1,9 @@
+name = "zeta-ai-chat-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Colab起動時に発行されたURLをここに入れてデプロイするか、ダッシュボードの「変数とシークレット」から設定してください
+COLAB_API_URL = ""
+# Colab側の EXPECTED_API_KEY と同じ合言葉を入れる場合は設定（ダッシュボードのSecret推奨）
+# AI_SHARED_KEY = ""
